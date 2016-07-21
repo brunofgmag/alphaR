@@ -1,0 +1,49 @@
+<?xml version="1.0">
+<ESTADOS>
+	<MENU>
+		<TEXTURAS>
+			<textura arquivo="assets/BotaoJogar.png" ID="botaojogar"/>
+			<textura arquivo="assets/BotaoSair.png" ID="botaosair"/>
+			<textura arquivo="assets/background.png" ID="background"/>
+			<textura arquivo="assets/alphaR_Nome.png" ID="alphar"/>
+		</TEXTURAS>
+
+		<OBJETOS>
+			<objeto tipo="ImagemEstatica" texturaID="background" x="0" y="0" h="704" w="960"/>
+			<objeto tipo="ImagemEstatica" texturaID="alphar" x="260" y="85" h="84" w="444"/>
+			<objeto tipo="BotaoMenu" texturaID="botaojogar" x="420" y="520" h="40" w="135" callbackID="0"/>
+			<objeto tipo="BotaoMenu" texturaID="botaosair" x="420" y="580" h="40" w="135" callbackID="1"/>
+		</OBJETOS>
+	</MENU>
+	<JOGO>
+		<TEXTURAS>
+			<textura arquivo="assets/Topo.png" ID="topo"/>
+			<textura arquivo="assets/carroVermelho.png" ID="carrovermelho"/>
+		</TEXTURAS>
+
+		<OBJETOS>
+			<objeto tipo="ImagemEstatica" texturaID="topo" x="0" y="0" h="78" w="960"/>
+		</OBJETOS>
+
+		<TEXTOS>
+			<texto ID="teste" x="20" y="20" h="30" w="600" tamanho="16" fonte="assets/8bw.ttf" R="255" G="255" B="255" texto="Eh isso ai cambada de noob!"/>
+		</TEXTOS>
+	</JOGO>
+	<PAUSA>
+		<TEXTURAS>
+			<textura arquivo="assets/BotaoJogar.png" ID="botaojogar"/>
+			<textura arquivo="assets/BotaoSair.png" ID="botaosair"/>
+			<textura arquivo="assets/background.png" ID="background"/>
+			<textura arquivo="assets/alphaR_Nome.png" ID="alphar"/>
+			<textura arquivo="assets/JogoPausado.png" ID="pause"/>
+		</TEXTURAS>
+
+		<OBJETOS>
+			<objeto tipo="ImagemEstatica" texturaID="background" x="0" y="0" h="704" w="960"/>
+			<objeto tipo="ImagemEstatica" texturaID="alphar" x="260" y="85" h="84" w="444"/>
+			<objeto tipo="GraficoAnimado" texturaID="pause" x="360" y="205" h="20" w="272" numFrames="2" animSpeed="3"/>
+			<objeto tipo="BotaoMenu" texturaID="botaojogar" x="420" y="520" h="40" w="135" callbackID="0"/>
+			<objeto tipo="BotaoMenu" texturaID="botaosair" x="420" y="580" h="40" w="135" callbackID="1"/>
+		</OBJETOS>
+	</PAUSA>
+</ESTADOS>
