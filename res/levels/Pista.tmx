@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.0" orientation="orthogonal" width="15" height="11" tilewidth="64" tileheight="64">
+ <tileset firstgid="1" name="tilepista" tilewidth="64" tileheight="64">
+  <image source="..\imgs\tilepista.png" width="512" height="1920"/>
+ </tileset>
+ <layer name="Pista" width="15" height="11">
+  <data encoding="base64" compression="zlib">
+   eJyl0TkPQUEQwPHn6GgciTMhoaPBaxyNo3E0jsbR0/FV6NChoyMhIeGj+Uu2mGweETb5JbOTmexM1jD+Px544RACCKrYFPkqaqI3hDBcQgxxFZdEvomW6M0g++WMNtjFPY+CRV0ZFTiFLno444IxJha71NHQdhlihDsemGL24y5HnDDHQuTb6Ggz++AXNVfcsMQKa5XvY6DNHEH0zQwbbLFDTjHFuwkkP+ywxwFF5fW/biWFNJ7YoBk4
+  </data>
+ </layer>
+ <layer name="Collidable" width="15" height="11">
+  <properties>
+   <property name="collidable" value=""/>
+  </properties>
+  <data encoding="base64" compression="zlib">
+   eJzrYWBg6KEQkwOoqZcUNxLSSw33UKIXm9uPA/EJMu09D8QX8NiND1wF4mNAfBSIrwHxQgLqkcFZID4HxHeB+B7UrlVE6gUAqIwl0g==
+  </data>
+ </layer>
+ <objectgroup name="PosicaoCarros" width="15" height="11">
+  <object name="JogadorUm" type="JogadorUm" x="461" y="105" width="30" height="13">
+   <properties>
+    <property name="angulo" value="90"/>
+    <property name="flip" value="2"/>
+    <property name="h" value="32"/>
+    <property name="texturaID" value="carronone"/>
+    <property name="w" value="17"/>
+   </properties>
+  </object>
+  <object name="JogadorDois" type="JogadorDois" x="461" y="140" width="30" height="13">
+   <properties>
+    <property name="angulo" value="90"/>
+    <property name="flip" value="2"/>
+    <property name="h" value="32"/>
+    <property name="texturaID" value="carronone"/>
+    <property name="w" value="17"/>
+   </properties>
+  </object>
+ </objectgroup>
+ <objectgroup name="Collidable" width="15" height="11">
+  <object x="2" y="46" width="969" height="31"/>
+  <object x="147" y="84" width="1"/>
+  <object x="98" y="-11" width="34" height="329"/>
+  <object x="1" y="291" width="131" height="28"/>
+  <object x="920" y="109" width="6"/>
+  <object x="251" y="189" width="129" height="133"/>
+  <object x="251" y="188" width="585" height="73"/>
+  <object x="941" y="65" width="31" height="661"/>
+  <object x="-59" y="687" width="1031" height="36"/>
+  <object x="503" y="566" width="334" height="22"/>
+  <object x="639" y="383" width="322" height="66"/>
+  <object x="374" y="256" width="144" height="196"/>
+  <object x="409" y="450" width="110" height="62"/>
+  <object x="441" y="506" width="95" height="63"/>
+  <object x="257" y="590" width="50" height="70"/>
+  <object x="241" y="460" width="33" height="137"/>
+  <object x="268" y="559" width="19" height="40"/>
+  <object x="290" y="629" width="34" height="72"/>
+  <object x="296" y="641" width="45" height="55"/>
+  <object x="330" y="657" width="37" height="40"/>
+  <object x="359" y="669" width="33" height="39"/>
+  <object x="384" y="679" width="29" height="27"/>
+  <object x="140" y="560" width="115" height="32"/>
+  <object x="103" y="430" width="42" height="163"/>
+  <object x="3" y="436" width="140" height="34"/>
+  <object x="-5" y="310" width="24" height="153"/>
+ </objectgroup>
+ <objectgroup name="Checkpoint" width="15" height="11">
+  <object x="495" y="71" width="34" height="123">
+   <properties>
+    <property name="id" value="0"/>
+   </properties>
+  </object>
+  <object x="778" y="71" width="40" height="126">
+   <properties>
+    <property name="id" value="1"/>
+   </properties>
+  </object>
+  <object x="638" y="258" width="41" height="134">
+   <properties>
+    <property name="id" value="2"/>
+   </properties>
+  </object>
+  <object x="769" y="441" width="48" height="134">
+   <properties>
+    <property name="id" value="3"/>
+   </properties>
+  </object>
+  <object x="512" y="578" width="41" height="120">
+   <properties>
+    <property name="id" value="4"/>
+   </properties>
+  </object>
+  <object x="265" y="477" width="155" height="29">
+   <properties>
+    <property name="id" value="5"/>
+   </properties>
+  </object>
+  <object x="132" y="221" width="126" height="51">
+   <properties>
+    <property name="id" value="6"/>
+   </properties>
+  </object>
+ </objectgroup>
+</map>

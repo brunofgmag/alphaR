@@ -2,23 +2,33 @@
 <ESTADOS>
 	<MENU>
 		<TEXTURAS>
-			<textura arquivo="assets/BotaoJogar.png" ID="botaojogar"/>
-			<textura arquivo="assets/BotaoSair.png" ID="botaosair"/>
-			<textura arquivo="assets/background.png" ID="background"/>
-			<textura arquivo="assets/alphaR_Nome.png" ID="alphar"/>
+			<textura arquivo="imgs/BotaoJogar.png" ID="botaojogar"/>
+			<textura arquivo="imgs/BotaoSair.png" ID="botaosair"/>
+			<textura arquivo="imgs/background.png" ID="background"/>
+			<textura arquivo="imgs/alphaR_Nome.png" ID="alphar"/>
 		</TEXTURAS>
 
 		<OBJETOS>
 			<objeto tipo="ImagemEstatica" texturaID="background" x="0" y="0" h="704" w="960"/>
-			<objeto tipo="ImagemEstatica" texturaID="alphar" x="260" y="85" h="84" w="444"/>
+			<objeto tipo="ImagemEstatica" texturaID="alphar" x="260" y="85" h="84" w="444" alpha="255"/>
 			<objeto tipo="BotaoMenu" texturaID="botaojogar" x="420" y="520" h="40" w="135" callbackID="0"/>
 			<objeto tipo="BotaoMenu" texturaID="botaosair" x="420" y="580" h="40" w="135" callbackID="1"/>
 		</OBJETOS>
+
+		<TEXTOS>
+			<texto ID="criado" x="490" y="675" tamanho="40" fonte="fonts/8bw.ttf" R="0" G="0" B="0" texto="Criado por"/>
+			<texto ID="brunom" x="670" y="675" tamanho="40" fonte="fonts/8bw.ttf" R="255" G="0" B="0" texto="Bruno Magalhaes"/>
+		</TEXTOS>
+
+		<TEXTOSDINAMICOS>
+		</TEXTOSDINAMICOS>
 	</MENU>
 	<JOGO>
 		<TEXTURAS>
-			<textura arquivo="assets/Topo.png" ID="topo"/>
-			<textura arquivo="assets/carroVermelho.png" ID="carrovermelho"/>
+			<textura arquivo="imgs/Topo.png" ID="topo"/>
+			<textura arquivo="imgs/carroVermelho.png" ID="carrovermelho"/>
+			<textura arquivo="imgs/carroAzul.png" ID="carroazul"/>
+			<textura arquivo="imgs/carroVerde.png" ID="carroverde"/>
 		</TEXTURAS>
 
 		<OBJETOS>
@@ -26,16 +36,32 @@
 		</OBJETOS>
 
 		<TEXTOS>
-			<texto ID="teste" x="20" y="20" h="30" w="600" tamanho="16" fonte="assets/8bw.ttf" R="255" G="255" B="255" texto="Eh isso ai cambada de noob!"/>
+			<texto ID="alphar_jogo" x="369" y="10" tamanho="85" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="alphaR"/>
+			<texto ID="jogadorum" x="5" y="3" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="Jogador 1:"/>
+			<texto ID="volta" x="5" y="25" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="Volta:"/>
+			<texto ID="tempo" x="5" y="46" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="Tempo:"/>
+			<texto ID="jogadordois" x="700" y="3" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="Jogador 2:"/>
+			<texto ID="volta" x="700" y="25" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="Volta:"/>
+			<texto ID="tempo" x="700" y="46" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="Tempo:"/>
 		</TEXTOS>
+
+		<TEXTOSDINAMICOS>
+			<textodinamico ID="D_tempo" x="90" y="46" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="0"/>
+			<textodinamico ID="D_tempo" x="785" y="46" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="0"/>
+			<textodinamico ID="D_jogadorumnome" x="125" y="3" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="0"/>
+			<textodinamico ID="D_jogadordoisnome" x="825" y="3" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="0"/>
+			<textodinamico ID="D_jogadorumvolta" x="80" y="25" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="1"/>
+			<textodinamico ID="D_jogadordoisvolta" x="780" y="25" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto="1"/>
+			<textodinamico ID="D_jogadorvencedor" x="100" y="300" tamanho="25" fonte="fonts/8bw.ttf" R="255" G="255" B="255" texto=""/>
+		</TEXTOSDINAMICOS>
 	</JOGO>
 	<PAUSA>
 		<TEXTURAS>
-			<textura arquivo="assets/BotaoJogar.png" ID="botaojogar"/>
-			<textura arquivo="assets/BotaoSair.png" ID="botaosair"/>
-			<textura arquivo="assets/background.png" ID="background"/>
-			<textura arquivo="assets/alphaR_Nome.png" ID="alphar"/>
-			<textura arquivo="assets/JogoPausado.png" ID="pause"/>
+			<textura arquivo="imgs/BotaoJogar.png" ID="botaojogar"/>
+			<textura arquivo="imgs/BotaoSair.png" ID="botaosair"/>
+			<textura arquivo="imgs/background.png" ID="background"/>
+			<textura arquivo="imgs/alphaR_Nome.png" ID="alphar"/>
+			<textura arquivo="imgs/JogoPausado.png" ID="pause"/>
 		</TEXTURAS>
 
 		<OBJETOS>
@@ -45,5 +71,13 @@
 			<objeto tipo="BotaoMenu" texturaID="botaojogar" x="420" y="520" h="40" w="135" callbackID="0"/>
 			<objeto tipo="BotaoMenu" texturaID="botaosair" x="420" y="580" h="40" w="135" callbackID="1"/>
 		</OBJETOS>
+
+		<TEXTOS>
+			<texto ID="criado" x="490" y="675" tamanho="40" fonte="fonts/8bw.ttf" R="0" G="0" B="0" texto="Criado por"/>
+			<texto ID="brunom" x="670" y="675" tamanho="40" fonte="fonts/8bw.ttf" R="255" G="0" B="0" texto="Bruno Magalhaes"/>
+		</TEXTOS>
+
+		<TEXTOSDINAMICOS>
+		</TEXTOSDINAMICOS>
 	</PAUSA>
 </ESTADOS>

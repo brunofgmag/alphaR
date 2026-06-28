@@ -1,0 +1,60 @@
+name: Build and release
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  VERSION: 0.0.1
+  TAG_NAME: 0.0.1
+  ARTIFACT_NAME: alphaR-0.0.1-win32
+  ZIP_NAME: alphaR-0.0.1-win32.zip
+
+jobs:
+  release:
+    name: Build Windows release
+    runs-on: windows-2025
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Build
+        shell: cmd
+        run: .\build.bat Release Win32 v145
+
+      - name: Package build
+        shell: pwsh
+        run: |
+          Compress-Archive -Path "bin\Release\*" -DestinationPath $env:ZIP_NAME -Force
+
+      - name: Upload workflow artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ env.ARTIFACT_NAME }}
+          path: ${{ env.ZIP_NAME }}
+
+      - name: Create GitHub release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $ErrorActionPreference = "Continue"
+          gh release view $env:TAG_NAME *> $null
+          $releaseExists = $LASTEXITCODE -eq 0
+          $ErrorActionPreference = "Stop"
+
+          if ($releaseExists) {
+            Write-Host "Release $env:TAG_NAME already exists. Skipping."
+            exit 0
+          }
+
+          gh release create $env:TAG_NAME $env:ZIP_NAME `
+            --target $env:GITHUB_SHA `
+            --title "alphaR $env:VERSION" `
+            --notes "Build final do alphaR $env:VERSION para Windows Win32."

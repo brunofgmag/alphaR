@@ -243,3 +243,19 @@ ModelManifest.xml
 
 # FAKE - F# Make
 .fake/
+# alphaR build artifacts
+/out/
+/bin/
+*.idb
+*.iobj
+*.ipdb
+*.res
+*.tlog
+*.lastbuildstate
+*.nativecodeanalysis.xml
+unsuccessfulbuild
+
+# OS generated files
+Thumbs.db
+.DS_Store
+/RCa*
