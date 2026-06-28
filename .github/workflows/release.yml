@@ -18,11 +18,21 @@ env:
 jobs:
   release:
     name: Build Windows release
-    runs-on: windows-2025
+    runs-on: windows-2025-vs2026
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v3
+        with:
+          vs-prerelease: true
+          msbuild-architecture: x86
+
+      - name: Verify MSBuild
+        shell: cmd
+        run: where MSBuild.exe
 
       - name: Build
         shell: cmd
